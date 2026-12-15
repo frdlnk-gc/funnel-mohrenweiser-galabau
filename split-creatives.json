@@ -1,0 +1,100 @@
+[
+ {
+  "logo": "logo-hd.png",
+  "primary": "#556B0C",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN GROSSERLACH (71577)",
+  "headline": [
+   "Fach-/Vorarbeiter (m/w/d)",
+   "im Garten- und Landschaftsbau"
+  ],
+  "name": "V02-wir-suchen",
+  "foto": "img/foto-hd-terrasse-natursteinmauer.jpg",
+  "panel": "top",
+  "panel_hoehe": 0.5,
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "subline": "Schwimmteiche, Natursteinmauern & hochwertige Beläge"
+ },
+ {
+  "logo": "logo-hd.png",
+  "primary": "#556B0C",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN GROSSERLACH (71577)",
+  "headline": [
+   "Fach-/Vorarbeiter (m/w/d)",
+   "im Garten- und Landschaftsbau"
+  ],
+  "name": "V02-wir-suchen",
+  "foto": "img/foto-hd-terrasse-natursteinmauer.jpg",
+  "panel": "top",
+  "panel_hoehe": 0.5,
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "subline": "Schwimmteiche, Natursteinmauern & hochwertige Beläge",
+  "format": "9x16",
+  "fokus_9x16": [
+   0.5,
+   0.5
+  ],
+  "zoom_9x16": 1.0
+ },
+ {
+  "logo": "logo-hd.png",
+  "primary": "#556B0C",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN GROSSERLACH (71577)",
+  "headline": [
+   "Fach-/Vorarbeiter (m/w/d)",
+   "im Garten- und Landschaftsbau"
+  ],
+  "name": "V03-checkliste",
+  "foto": "img/foto-hd-trockenmauer-pool.jpg",
+  "panel": "bottom",
+  "panel_hoehe": 0.58,
+  "panel_bg": "#FFFFFF",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "checkliste": [
+   "4-Tage-Woche",
+   "Urlaubs- & Weihnachtsgeld",
+   "Unbefristet – Voll- oder Teilzeit"
+  ]
+ },
+ {
+  "logo": "logo-hd.png",
+  "primary": "#556B0C",
+  "cta": "Job-Angebot in 60 Sekunden erhalten",
+  "kicker": "WIR SUCHEN IN GROSSERLACH (71577)",
+  "headline": [
+   "Fach-/Vorarbeiter (m/w/d)",
+   "im Garten- und Landschaftsbau"
+  ],
+  "name": "V03-checkliste",
+  "foto": "img/foto-hd-trockenmauer-pool.jpg",
+  "panel": "bottom",
+  "panel_hoehe": 0.58,
+  "panel_bg": "#FFFFFF",
+  "fokus": [
+   0.5,
+   0.5
+  ],
+  "checkliste": [
+   "4-Tage-Woche",
+   "Urlaubs- & Weihnachtsgeld",
+   "Unbefristet – Voll- oder Teilzeit"
+  ],
+  "format": "9x16",
+  "fokus_9x16": [
+   0.5,
+   0.5
+  ],
+  "zoom_9x16": 1.0
+ }
+]

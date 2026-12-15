@@ -1,0 +1,45 @@
+{
+ "firma": "Felix Mohrenweiser",
+ "p": "#556B0C",
+ "ort": "Großerlach",
+ "umg": "Großerlach · Murrhardt · Backnang",
+ "zentrum": [
+  49.0408959,
+  9.5727279
+ ],
+ "logo": "logo-hd.png",
+ "stelle": "Fach-/Vorarbeiter im Garten- und Landschaftsbau (m/w/d)",
+ "frage": "Lust auf eine 4-Tage-Woche?",
+ "frage_sub": "Als Fach- oder Vorarbeiter bei Felix Mohrenweiser in Großerlach: unbefristet, mit Urlaubs- und Weihnachtsgeld.",
+ "f_photo": [
+  "img/foto-hd-pergola-pflasterspirale.jpg",
+  "50% 55%"
+ ],
+ "pola": [
+  [
+   "Trockenmauer am Pool",
+   "img/foto-hd-trockenmauer-pool.jpg",
+   "50% 60%",
+   75,
+   362,
+   -5
+  ],
+  [
+   "Pflasterspirale",
+   "img/foto-hd-pergola-pflasterspirale.jpg",
+   "50% 70%",
+   560,
+   337,
+   4
+  ],
+  [
+   "Sitzplatz aus Naturstein",
+   "img/foto-hd-trockenmauer-sitzplatz.jpg",
+   "50% 55%",
+   255,
+   742,
+   -2
+  ]
+ ],
+ "pola_size": 56
+}
