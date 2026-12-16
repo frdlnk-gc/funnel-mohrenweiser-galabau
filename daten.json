@@ -1,148 +1,148 @@
 {
- "firma": "Felix Mohrenweiser Garten- und Landschaftsbau",
- "firma_genitiv": "von Felix Mohrenweiser Garten- und Landschaftsbau",
- "stelle": "Fach-/Vorarbeiter im Garten- und Landschaftsbau (m/w/d)",
- "ort": "Großerlach",
- "plz": "71577",
- "branche": "galabau",
- "stelle_id": 1560,
- "farbe_primary": "#556B0C",
- "farbe_secondary": "#A0B818",
- "region_badge": "Großerlach & Umgebung",
- "benefit_top": "4-Tage-Woche",
- "benefits": [
-  "4-Tage-Woche",
-  "Unbefristeter Arbeitsvertrag in Voll- oder Teilzeit",
-  "Urlaubsgeld & Weihnachtsgeld",
-  "Kostenlose Mahlzeiten bzw. Verpflegungspauschale",
-  "Kostenübernahme für berufliche Zertifizierungen",
-  "Gesundheitsangebote",
-  "Kostenlose Gartengeräte zur privaten Nutzung & ermäßigte Preise für Pflanzen und Gartenprodukte",
-  "Familiäres Team mit freundlichem Arbeitsklima, Betriebsausflügen, Mitarbeiter-Events & regelmäßigen Firmenfeiern"
- ],
- "aufgaben": [
-  "Du gestaltest vorwiegend private Gärten – mit Erd-, Bagger- und Mauerbauarbeiten",
-  "Du verlegst Pflaster-, Platten- und Holzbeläge aus Naturstein, Beton und Holz",
-  "Du baust Wassergärten wie Pools, Schwimmteiche und Zisternen, setzt Zäune und Sichtschutz und legst Rasen- und Blumenflächen an",
-  "Du bedienst unsere Maschinen und Geräte – als Vorarbeiter führst du eine kleine Kolonne und leitest die Baustellen eigenverantwortlich"
- ],
- "anforderung": "Du hast eine abgeschlossene Ausbildung zum Gärtner (m/w/d) oder eine vergleichbare Ausbildung aus einem naheliegenden Bereich – auch Quereinsteiger mit langjähriger Berufserfahrung in der grünen Branche sind herzlich willkommen. Du hast Führerschein Klasse B (LKW-Führerschein wünschenswert, kein Muss), bist teamfähig, zuverlässig und sprichst Deutsch in Wort und Schrift. Für die Vorarbeiter-Position bringst du idealerweise schon Erfahrung als Vorarbeiter (m/w/d) mit.",
- "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
- "fachrichtungen": [
-  {
-   "label": "Gärtner Garten- und Landschaftsbau",
-   "icon": "🌿",
-   "qualifikationen": [
-    {
-     "label": "Erfahrung als Vorarbeiter",
-     "icon": "🦺"
-    },
-    {
-     "label": "Facharbeiter / ausgelernt",
-     "icon": "🌿"
-    },
-    {
-     "label": "Gerade ausgelernt",
-     "icon": "🌱"
-    }
-   ]
-  },
-  {
-   "label": "Vergleichbare Ausbildung",
-   "icon": "🧱",
-   "qualifikationen": [
-    {
-     "label": "Erfahrung als Vorarbeiter",
-     "icon": "🦺"
-    },
-    {
-     "label": "Facharbeiter / ausgelernt",
-     "icon": "🌿"
-    },
-    {
-     "label": "Gerade ausgelernt",
-     "icon": "🌱"
-    }
-   ]
-  },
-  {
-   "label": "Quereinstieg grüne Branche",
-   "icon": "🌳",
-   "qualifikationen": [
-    {
-     "label": "Mehr als 5 Jahre Erfahrung",
-     "icon": "💪"
-    },
-    {
-     "label": "2–5 Jahre Erfahrung",
-     "icon": "📈"
-    },
-    {
-     "label": "Unter 2 Jahre Erfahrung",
-     "icon": "🌱"
-    }
-   ]
-  },
-  {
-   "label": "Anderer Bereich",
-   "icon": "🔄",
-   "qualifikationen": [
-    {
-     "label": "Ausbildung in anderem Beruf",
-     "icon": "📘"
-    },
-    {
-     "label": "Erfahren ohne Ausbildung",
-     "icon": "💪"
-    },
-    {
-     "label": "Noch keine Berufserfahrung",
-     "icon": "🎒"
-    }
-   ]
-  }
- ],
- "fuehrerschein_optionen": [
-  {
-   "label": "Ja, Klasse B",
-   "icon": "🚗"
-  },
-  {
-   "label": "Ja, B und LKW (C/CE)",
-   "icon": "🚚"
-  },
-  {
-   "label": "Nein",
-   "icon": "❌"
-  }
- ],
- "ueber": {
-  "fakten": [
-   {
-    "zahl": "2005",
-    "label": "gegründet"
-   }
+  "firma": "Felix Mohrenweiser Garten- und Landschaftsbau",
+  "firma_genitiv": "von Felix Mohrenweiser Garten- und Landschaftsbau",
+  "stelle": "Fach-/Vorarbeiter im Garten- und Landschaftsbau (m/w/d)",
+  "ort": "Großerlach",
+  "plz": "71577",
+  "branche": "galabau",
+  "stelle_id": 1560,
+  "farbe_primary": "#556B0C",
+  "farbe_secondary": "#A0B818",
+  "region_badge": "Großerlach & Umgebung",
+  "benefit_top": "4-Tage-Woche",
+  "benefits": [
+    "4-Tage-Woche",
+    "Unbefristeter Arbeitsvertrag in Voll- oder Teilzeit",
+    "Urlaubsgeld & Weihnachtsgeld",
+    "Kostenlose Mahlzeiten bzw. Verpflegungspauschale",
+    "Kostenübernahme für berufliche Zertifizierungen",
+    "Gesundheitsangebote",
+    "Kostenlose Gartengeräte zur privaten Nutzung & ermäßigte Preise für Pflanzen und Gartenprodukte",
+    "Familiäres Team mit freundlichem Arbeitsklima, Betriebsausflügen, Mitarbeiter-Events & regelmäßigen Firmenfeiern"
   ],
-  "text": "Felix Mohrenweiser Garten- und Landschaftsbau aus Großerlach gestaltet vorwiegend private Gärten zu echten Wohlfühlorten – von Schwimmteichen über Natursteinmauern bis zu hochwertigen Belagsarbeiten. Mit einem umfangreichen Maschinen- und Fuhrpark werden kleine wie große Projekte schnell und effektiv umgesetzt."
- },
- "kunde_tab": "139 Mohrenweiser GaLaBau",
- "quelle": "https://mohrenweiser-galabau.green-careers.de",
- "logo": "logo.png",
- "hero_bild": "img/f01-terrasse-natursteinmauer.jpg",
- "bilder": [
-  "img/f02-trockenmauer-pool.jpg",
-  "img/f03-pergola-pflasterspirale.jpg",
-  "img/f04-polygonalplatten-hochbeet.jpg",
-  "img/f05-staketenzaun-pflaster.jpg",
-  "img/f06-trockenmauer-sitzplatz.jpg",
-  "img/f07-natursteinmauer-terrasse.jpg",
-  "img/f10-natursteinwand.jpg"
- ],
- "karte": {
-  "bild": "img/karte.jpg",
-  "label": "Großerlach (71577)"
- },
- "meta_geo": [
-  "Schöntalstraße 5, 71577 Großerlach"
- ]
+  "aufgaben": [
+    "Du gestaltest vorwiegend private Gärten – mit Erd-, Bagger- und Mauerbauarbeiten",
+    "Du verlegst Pflaster-, Platten- und Holzbeläge aus Naturstein, Beton und Holz",
+    "Du baust Wassergärten wie Pools, Schwimmteiche und Zisternen, setzt Zäune und Sichtschutz und legst Rasen- und Blumenflächen an",
+    "Du bedienst unsere Maschinen und Geräte – als Vorarbeiter führst du eine kleine Kolonne und leitest die Baustellen eigenverantwortlich"
+  ],
+  "anforderung": "Du hast eine abgeschlossene Ausbildung zum Gärtner (m/w/d) oder eine vergleichbare Ausbildung aus einem naheliegenden Bereich – auch Quereinsteiger mit langjähriger Berufserfahrung in der grünen Branche sind herzlich willkommen. Du hast Führerschein Klasse B (LKW-Führerschein wünschenswert, kein Muss), bist teamfähig, zuverlässig und sprichst Deutsch in Wort und Schrift. Für die Vorarbeiter-Position bringst du idealerweise schon Erfahrung als Vorarbeiter (m/w/d) mit.",
+  "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+  "fachrichtungen": [
+    {
+      "label": "Gärtner Garten- und Landschaftsbau",
+      "icon": "🌿",
+      "qualifikationen": [
+        {
+          "label": "Erfahrung als Vorarbeiter",
+          "icon": "🦺"
+        },
+        {
+          "label": "Facharbeiter / ausgelernt",
+          "icon": "🌿"
+        },
+        {
+          "label": "Gerade ausgelernt",
+          "icon": "🌱"
+        }
+      ]
+    },
+    {
+      "label": "Vergleichbare Ausbildung",
+      "icon": "🧱",
+      "qualifikationen": [
+        {
+          "label": "Erfahrung als Vorarbeiter",
+          "icon": "🦺"
+        },
+        {
+          "label": "Facharbeiter / ausgelernt",
+          "icon": "🌿"
+        },
+        {
+          "label": "Gerade ausgelernt",
+          "icon": "🌱"
+        }
+      ]
+    },
+    {
+      "label": "Quereinstieg grüne Branche",
+      "icon": "🌳",
+      "qualifikationen": [
+        {
+          "label": "Mehr als 5 Jahre Erfahrung",
+          "icon": "💪"
+        },
+        {
+          "label": "2–5 Jahre Erfahrung",
+          "icon": "📈"
+        },
+        {
+          "label": "Unter 2 Jahre Erfahrung",
+          "icon": "🌱"
+        }
+      ]
+    },
+    {
+      "label": "Anderer Bereich",
+      "icon": "🔄",
+      "qualifikationen": [
+        {
+          "label": "Ausbildung in anderem Beruf",
+          "icon": "📘"
+        },
+        {
+          "label": "Erfahren ohne Ausbildung",
+          "icon": "💪"
+        },
+        {
+          "label": "Noch keine Berufserfahrung",
+          "icon": "🎒"
+        }
+      ]
+    }
+  ],
+  "fuehrerschein_optionen": [
+    {
+      "label": "Ja, Klasse B",
+      "icon": "🚗"
+    },
+    {
+      "label": "Ja, B und LKW (C/CE)",
+      "icon": "🚚"
+    },
+    {
+      "label": "Nein",
+      "icon": "❌"
+    }
+  ],
+  "ueber": {
+    "fakten": [
+      {
+        "zahl": "2005",
+        "label": "gegründet"
+      }
+    ],
+    "text": "Felix Mohrenweiser Garten- und Landschaftsbau aus Großerlach gestaltet vorwiegend private Gärten zu echten Wohlfühlorten – von Schwimmteichen über Natursteinmauern bis zu hochwertigen Belagsarbeiten. Mit einem umfangreichen Maschinen- und Fuhrpark werden kleine wie große Projekte schnell und effektiv umgesetzt."
+  },
+  "kunde_tab": "139 Mohrenweiser GaLaBau",
+  "quelle": "https://mohrenweiser-galabau.green-careers.de",
+  "logo": "logo.png",
+  "hero_bild": "img/f01-terrasse-natursteinmauer.jpg",
+  "bilder": [
+    "img/f02-trockenmauer-pool.jpg",
+    "img/f03-pergola-pflasterspirale.jpg",
+    "img/f04-polygonalplatten-hochbeet.jpg",
+    "img/f05-staketenzaun-pflaster.jpg",
+    "img/f06-trockenmauer-sitzplatz.jpg",
+    "img/f11-rasen-garten.jpg",
+    "img/f10-natursteinwand.jpg"
+  ],
+  "karte": {
+    "bild": "img/karte.jpg",
+    "label": "Großerlach (71577)"
+  },
+  "meta_geo": [
+    "Schöntalstraße 5, 71577 Großerlach"
+  ]
 }
